@@ -2,7 +2,7 @@
 
 Static map of every nonstop passenger destination from Hong Kong International Airport (HKG). No build step: open `index.html` through any static file server.
 
-截至 **2026年10月29日**：146 個城市、152 個機場。介面為繁體中文（香港）。
+截至 **2027年1月1日**：147 個城市、153 個機場。介面為繁體中文（香港）。
 
 ## 睇地圖
 
@@ -31,7 +31,7 @@ GitHub Pages（由 `main` 分支根目錄發佈）：
 
 | 內容 | 來源 |
 | --- | --- |
-| 航點、航空公司、備註 | [Wikipedia — Hong Kong International Airport — Airlines and destinations](https://en.wikipedia.org/wiki/Hong_Kong_International_Airport#Airlines_and_destinations)（整理截至 2026-10-29；條目引用存取日期 2026-10-17）。只包括客運直航，不包括貨運。 |
+| 航點、航空公司、備註 | [Wikipedia — Hong Kong International Airport — Airlines and destinations](https://en.wikipedia.org/wiki/Hong_Kong_International_Airport#Airlines_and_destinations)（整理截至 2027-01-01；對照維基百科客運航點表現行修訂，約 2026年12月下旬）。只包括客運直航，不包括貨運。 |
 | 緯度、經度、英文機場名、ICAO | [OurAirports](https://ourairports.com/data/) `airports.csv`，以 IATA 代碼對照 `scheduled_service=yes` 的 large／medium airport。座標不是估算。 |
 
 金邊用現正營運的 Techo International Airport（KTI）。烏蘭巴托用 Chinggis Khaan International Airport（UBN）。舊代碼 PNH、ULN 在 OurAirports 已沒有定期航班。

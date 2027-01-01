@@ -2,7 +2,7 @@
 """Join the HKG passenger destination table to OurAirports coordinates.
 
 The route table is the Wikipedia "Hong Kong International Airport" passenger
-destinations compilation dated 29 October 2026 (146 cities / 152 airports).
+destinations compilation dated 1 January 2027 (147 cities / 153 airports).
 Lat/lon, English airport name, and ICAO come from OurAirports airports.csv
 matched on IATA code. Coordinates are never invented.
 
@@ -60,6 +60,7 @@ IATA = {
     "Lijiang": "LJG",
     "Nanjing": "NKG",
     "Nanning": "NNG",
+    "Nantong": "NTG",
     "Ningbo": "NGB",
     "Qingdao": "TAO",
     "Sanya": "SYX",
@@ -334,8 +335,8 @@ def round6(value: str) -> float:
 
 
 def build(routes: list[dict], airports_path: Path) -> dict:
-    if len(routes) != 152:
-        sys.exit(f"expected 152 route rows, found {len(routes)}")
+    if len(routes) != 153:
+        sys.exit(f"expected 153 route rows, found {len(routes)}")
     missing = [row["cityEn"] for row in routes if row["cityEn"] not in IATA]
     extra = sorted(set(IATA) - {row["cityEn"] for row in routes})
     if missing or extra:
@@ -384,9 +385,9 @@ def build(routes: list[dict], airports_path: Path) -> dict:
 
     destinations.sort(key=lambda item: (REGION_ORDER[item["region"]], item["cityEn"].casefold()))
     city_count = len({item["cityKey"] for item in destinations})
-    if city_count != 146:
+    if city_count != 147:
         grouped = Counter(item["cityKey"] for item in destinations)
-        sys.exit(f"expected 146 cities, found {city_count}: {[k for k, v in grouped.items() if v > 1]}")
+        sys.exit(f"expected 147 cities, found {city_count}: {[k for k, v in grouped.items() if v > 1]}")
 
     origin_lat = round6(origin_row["latitude_deg"])
     origin_lon = round6(origin_row["longitude_deg"])
@@ -395,8 +396,8 @@ def build(routes: list[dict], airports_path: Path) -> dict:
 
     return {
         "meta": {
-            "asOf": "2026-10-29",
-            "asOfLabel": "2026年10月29日",
+            "asOf": "2027-01-01",
+            "asOfLabel": "2027年1月1日",
             "cityCount": city_count,
             "airportCount": len(destinations),
             "origin": {
@@ -415,7 +416,7 @@ def build(routes: list[dict], airports_path: Path) -> dict:
                     "role": "destinations",
                     "name": "Wikipedia — Hong Kong International Airport — Airlines and destinations",
                     "url": "https://en.wikipedia.org/wiki/Hong_Kong_International_Airport#Airlines_and_destinations",
-                    "note": "客運直航航點、航空公司及季節性／新開航／暫停備註取自該頁航點表，整理截至 2026年10月29日（維基百科引用資料存取日期 2026-10-17）。不包括貨運。航空公司名稱保留英文。",
+                    "note": "客運直航航點、航空公司及季節性／包機／新開航／暫停備註取自該頁航點表，整理截至 2027年1月1日（對照維基百科客運航點表現行修訂，約 2026年12月下旬）。不包括貨運。航空公司名稱保留英文。",
                 },
                 {
                     "role": "coordinates",
@@ -439,7 +440,7 @@ def assert_name_match_origin(row: dict) -> None:
 def extract_canvas(canvas: Path, routes_out: Path) -> list[dict]:
     routes = load_routes_from_canvas(canvas)
     payload = {
-        "description": "Passenger nonstop destinations from HKG, extracted from the Wikipedia destination table compilation dated 2026-10-29. Airlines keep parenthetical seasonal/new/suspended notes.",
+        "description": "Passenger nonstop destinations from HKG, extracted from the Wikipedia destination table compilation dated 2027-01-01. Airlines keep parenthetical seasonal/charter/new/suspended notes.",
         "routes": routes,
     }
     routes_out.parent.mkdir(parents=True, exist_ok=True)
