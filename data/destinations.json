@@ -1,9 +1,9 @@
 {
   "meta": {
-    "asOf": "2026-10-29",
-    "asOfLabel": "2026年10月29日",
-    "cityCount": 146,
-    "airportCount": 152,
+    "asOf": "2027-01-01",
+    "asOfLabel": "2027年1月1日",
+    "cityCount": 147,
+    "airportCount": 153,
     "origin": {
       "iata": "HKG",
       "icao": "VHHH",
@@ -69,14 +69,14 @@
         "role": "destinations",
         "name": "Wikipedia — Hong Kong International Airport — Airlines and destinations",
         "url": "https://en.wikipedia.org/wiki/Hong_Kong_International_Airport#Airlines_and_destinations",
-        "note": "客運直航航點、航空公司及季節性／新開航／暫停備註取自該頁航點表，整理截至 2026年10月29日（維基百科引用資料存取日期 2026-10-17）。不包括貨運。航空公司名稱保留英文。"
+        "note": "客運直航航點、航空公司及季節性／包機／新開航／暫停備註取自該頁航點表，整理截至 2027年1月1日（對照維基百科客運航點表現行修訂，約 2026年12月下旬）。不包括貨運。航空公司名稱保留英文。"
       },
       {
         "role": "coordinates",
         "name": "OurAirports",
         "url": "https://ourairports.com/data/",
         "note": "緯度、經度、英文機場名稱及 ICAO 以 IATA 代碼對照 OurAirports airports.csv，只採用 scheduled_service 為 yes 的 large_airport 或 medium_airport。金邊為 Techo International Airport（KTI／VDTI）；舊碼 PNH 已無定期航班。烏蘭巴托為 Chinggis Khaan International Airport（UBN／ZMCK）；舊碼 ULN 已無定期航班。",
-        "airportsCsvSha256": "9c1f3295b59f84c475f8c8555fa102505d7b4af0f931002cc5558dfeee1e43aa"
+        "airportsCsvSha256": "3d01d6ac5102e2e3691b9dcb11df1a021ba45022831c9db815965280ba171043"
       }
     ],
     "macauNote": "澳門與香港之間沒有定期客運航班，因此「台灣／澳門」只列出台灣航點。"
@@ -394,16 +394,14 @@
       "airlines": [
         {
           "name": "Greater Bay Airlines",
-          "note": "季節性",
-          "tags": [
-            "季節性"
-          ]
+          "note": "包機",
+          "tags": []
         }
       ],
       "notes": [
-        "Greater Bay Airlines：季節性"
+        "Greater Bay Airlines：包機"
       ],
-      "airlinesRaw": "Greater Bay Airlines（季節性）"
+      "airlinesRaw": "Greater Bay Airlines（包機）"
     },
     {
       "iata": "DNH",
@@ -421,22 +419,15 @@
       "lon": 94.812827,
       "airlines": [
         {
-          "name": "Greater Bay Airlines",
-          "note": null,
-          "tags": []
-        },
-        {
           "name": "Hong Kong Airlines",
-          "note": "季節性",
-          "tags": [
-            "季節性"
-          ]
+          "note": "包機",
+          "tags": []
         }
       ],
       "notes": [
-        "Hong Kong Airlines：季節性"
+        "Hong Kong Airlines：包機"
       ],
-      "airlinesRaw": "Greater Bay Airlines、Hong Kong Airlines（季節性）"
+      "airlinesRaw": "Hong Kong Airlines（包機）"
     },
     {
       "iata": "ENH",
@@ -657,13 +648,22 @@
       "lon": 126.25,
       "airlines": [
         {
+          "name": "Cathay Pacific",
+          "note": "2027-01-08 開航",
+          "tags": [
+            "新開航"
+          ]
+        },
+        {
           "name": "China Southern Airlines",
           "note": null,
           "tags": []
         }
       ],
-      "notes": [],
-      "airlinesRaw": "China Southern Airlines"
+      "notes": [
+        "Cathay Pacific：2027-01-08 開航"
+      ],
+      "airlinesRaw": "Cathay Pacific（2027-01-08 開航）、China Southern Airlines"
     },
     {
       "iata": "HFE",
@@ -687,31 +687,27 @@
         },
         {
           "name": "HK Express",
-          "note": "2026-12-03 開航",
-          "tags": [
-            "新開航"
-          ]
+          "note": null,
+          "tags": []
         }
       ],
-      "notes": [
-        "HK Express：2026-12-03 開航"
-      ],
-      "airlinesRaw": "China Eastern Airlines、HK Express（2026-12-03 開航）"
+      "notes": [],
+      "airlinesRaw": "China Eastern Airlines、HK Express"
     },
     {
       "iata": "HET",
       "icao": "ZBHH",
-      "ourAirportsId": "ZBHH",
+      "ourAirportsId": "CN-0418",
       "cityZh": "呼和浩特",
       "cityEn": "Hohhot",
       "cityKey": "Hohhot",
-      "airportName": "Hohhot Baita International Airport",
+      "airportName": "Hohhot Shengle International Airport",
       "municipality": "Hohhot",
       "country": "CN",
       "region": "CN",
       "regionZh": "中國內地",
-      "lat": 40.849658,
-      "lon": 111.824598,
+      "lat": 40.479722,
+      "lon": 111.573056,
       "airlines": [
         {
           "name": "Greater Bay Airlines",
@@ -908,6 +904,34 @@
       ],
       "notes": [],
       "airlinesRaw": "Shenzhen Airlines"
+    },
+    {
+      "iata": "NTG",
+      "icao": "ZSNT",
+      "ourAirportsId": "ZSNT",
+      "cityZh": "南通",
+      "cityEn": "Nantong",
+      "cityKey": "Nantong",
+      "airportName": "Nantong Xingdong International Airport",
+      "municipality": "Nantong (Tongzhou)",
+      "country": "CN",
+      "region": "CN",
+      "regionZh": "中國內地",
+      "lat": 32.073566,
+      "lon": 120.980076,
+      "airlines": [
+        {
+          "name": "HK Express",
+          "note": "2027-01-29 開航",
+          "tags": [
+            "新開航"
+          ]
+        }
+      ],
+      "notes": [
+        "HK Express：2027-01-29 開航"
+      ],
+      "airlinesRaw": "HK Express（2027-01-29 開航）"
     },
     {
       "iata": "NGB",
@@ -2006,10 +2030,8 @@
       "airlines": [
         {
           "name": "Greater Bay Airlines",
-          "note": "2026-12-17 復航",
-          "tags": [
-            "復航"
-          ]
+          "note": null,
+          "tags": []
         },
         {
           "name": "HK Express",
@@ -2017,10 +2039,8 @@
           "tags": []
         }
       ],
-      "notes": [
-        "Greater Bay Airlines：2026-12-17 復航"
-      ],
-      "airlinesRaw": "Greater Bay Airlines（2026-12-17 復航）、HK Express"
+      "notes": [],
+      "airlinesRaw": "Greater Bay Airlines、HK Express"
     },
     {
       "iata": "SHI",
@@ -2213,7 +2233,7 @@
       "cityZh": "清州",
       "cityEn": "Cheongju",
       "cityKey": "Cheongju",
-      "airportName": "Cheongju International Airport/Cheongju Air Base (K-59/G-513)",
+      "airportName": "Cheongju International Airport",
       "municipality": "Cheongju",
       "country": "KR",
       "region": "KR",
@@ -2311,11 +2331,6 @@
           "tags": []
         },
         {
-          "name": "Asiana Airlines",
-          "note": null,
-          "tags": []
-        },
-        {
           "name": "Cathay Pacific",
           "note": null,
           "tags": []
@@ -2354,7 +2369,7 @@
       "notes": [
         "Air Busan：季節性"
       ],
-      "airlinesRaw": "Air Busan（季節性）、Air Premia、Asiana Airlines、Cathay Pacific、Eastar Jet、HK Express、Hong Kong Airlines、Jeju Air、Korean Air、Trinity Airways"
+      "airlinesRaw": "Air Busan（季節性）、Air Premia、Cathay Pacific、Eastar Jet、HK Express、Hong Kong Airlines、Jeju Air、Korean Air、Trinity Airways"
     },
     {
       "iata": "BWN",
@@ -3162,16 +3177,14 @@
       "airlines": [
         {
           "name": "Greater Bay Airlines",
-          "note": "季節性",
-          "tags": [
-            "季節性"
-          ]
+          "note": "包機",
+          "tags": []
         }
       ],
       "notes": [
-        "Greater Bay Airlines：季節性"
+        "Greater Bay Airlines：包機"
       ],
-      "airlinesRaw": "Greater Bay Airlines（季節性）"
+      "airlinesRaw": "Greater Bay Airlines（包機）"
     },
     {
       "iata": "VTE",
@@ -3432,13 +3445,22 @@
       "lon": 72.867897,
       "airlines": [
         {
+          "name": "Air India",
+          "note": "2027-04-10 開航",
+          "tags": [
+            "新開航"
+          ]
+        },
+        {
           "name": "Cathay Pacific",
           "note": null,
           "tags": []
         }
       ],
-      "notes": [],
-      "airlinesRaw": "Cathay Pacific"
+      "notes": [
+        "Air India：2027-04-10 開航"
+      ],
+      "airlinesRaw": "Air India（2027-04-10 開航）、Cathay Pacific"
     },
     {
       "iata": "AUH",
@@ -3505,7 +3527,7 @@
       "airlines": [
         {
           "name": "Cathay Pacific",
-          "note": "暫停，2027-01-31 復航",
+          "note": "暫停，2027-03-28 復航",
           "tags": [
             "暫停",
             "復航"
@@ -3518,9 +3540,9 @@
         }
       ],
       "notes": [
-        "Cathay Pacific：暫停，2027-01-31 復航"
+        "Cathay Pacific：暫停，2027-03-28 復航"
       ],
-      "airlinesRaw": "Cathay Pacific（暫停，2027-01-31 復航）、Emirates"
+      "airlinesRaw": "Cathay Pacific（暫停，2027-03-28 復航）、Emirates"
     },
     {
       "iata": "IST",
@@ -3563,7 +3585,7 @@
       "airlines": [
         {
           "name": "Cathay Pacific",
-          "note": "暫停，2027-01-31 復航",
+          "note": "暫停，2027-03-29 復航",
           "tags": [
             "暫停",
             "復航"
@@ -3571,9 +3593,9 @@
         }
       ],
       "notes": [
-        "Cathay Pacific：暫停，2027-01-31 復航"
+        "Cathay Pacific：暫停，2027-03-29 復航"
       ],
-      "airlinesRaw": "Cathay Pacific（暫停，2027-01-31 復航）"
+      "airlinesRaw": "Cathay Pacific（暫停，2027-03-29 復航）"
     },
     {
       "iata": "AMS",
@@ -3934,10 +3956,15 @@
           "name": "Cathay Pacific",
           "note": null,
           "tags": []
+        },
+        {
+          "name": "Swiss International Air Lines",
+          "note": null,
+          "tags": []
         }
       ],
       "notes": [],
-      "airlinesRaw": "Cathay Pacific"
+      "airlinesRaw": "Cathay Pacific、Swiss International Air Lines"
     },
     {
       "iata": "BOS",
@@ -4306,24 +4333,20 @@
       "airlines": [
         {
           "name": "Greater Bay Airlines",
-          "note": "季節性",
-          "tags": [
-            "季節性"
-          ]
+          "note": "包機",
+          "tags": []
         },
         {
           "name": "Hong Kong Airlines",
-          "note": "季節性",
-          "tags": [
-            "季節性"
-          ]
+          "note": "包機",
+          "tags": []
         }
       ],
       "notes": [
-        "Greater Bay Airlines：季節性",
-        "Hong Kong Airlines：季節性"
+        "Greater Bay Airlines：包機",
+        "Hong Kong Airlines：包機"
       ],
-      "airlinesRaw": "Greater Bay Airlines（季節性）、Hong Kong Airlines（季節性）"
+      "airlinesRaw": "Greater Bay Airlines（包機）、Hong Kong Airlines（包機）"
     },
     {
       "iata": "MEL",

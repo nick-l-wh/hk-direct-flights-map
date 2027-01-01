@@ -1,5 +1,5 @@
 {
-  "description": "Passenger nonstop destinations from HKG, extracted from the Wikipedia destination table compilation dated 2026-10-29. Airlines keep parenthetical seasonal/new/suspended notes.",
+  "description": "Passenger nonstop destinations from HKG, extracted from the Wikipedia destination table compilation dated 2027-01-01. Airlines keep parenthetical seasonal/charter/new/suspended notes.",
   "routes": [
     {
       "region": "AF",
@@ -71,13 +71,13 @@
       "region": "CN",
       "cityZh": "大同",
       "cityEn": "Datong",
-      "airlinesRaw": "Greater Bay Airlines（季節性）"
+      "airlinesRaw": "Greater Bay Airlines（包機）"
     },
     {
       "region": "CN",
       "cityZh": "敦煌",
       "cityEn": "Dunhuang",
-      "airlinesRaw": "Greater Bay Airlines、Hong Kong Airlines（季節性）"
+      "airlinesRaw": "Hong Kong Airlines（包機）"
     },
     {
       "region": "CN",
@@ -125,13 +125,13 @@
       "region": "CN",
       "cityZh": "哈爾濱",
       "cityEn": "Harbin",
-      "airlinesRaw": "China Southern Airlines"
+      "airlinesRaw": "Cathay Pacific（2027-01-08 開航）、China Southern Airlines"
     },
     {
       "region": "CN",
       "cityZh": "合肥",
       "cityEn": "Hefei",
-      "airlinesRaw": "China Eastern Airlines、HK Express（2026-12-03 開航）"
+      "airlinesRaw": "China Eastern Airlines、HK Express"
     },
     {
       "region": "CN",
@@ -180,6 +180,12 @@
       "cityZh": "南寧",
       "cityEn": "Nanning",
       "airlinesRaw": "Shenzhen Airlines"
+    },
+    {
+      "region": "CN",
+      "cityZh": "南通",
+      "cityEn": "Nantong",
+      "airlinesRaw": "HK Express（2027-01-29 開航）"
     },
     {
       "region": "CN",
@@ -407,7 +413,7 @@
       "region": "EU",
       "cityZh": "蘇黎世",
       "cityEn": "Zurich",
-      "airlinesRaw": "Cathay Pacific"
+      "airlinesRaw": "Cathay Pacific、Swiss International Air Lines"
     },
     {
       "region": "JP",
@@ -461,7 +467,7 @@
       "region": "JP",
       "cityZh": "仙台",
       "cityEn": "Sendai",
-      "airlinesRaw": "Greater Bay Airlines（2026-12-17 復航）、HK Express"
+      "airlinesRaw": "Greater Bay Airlines、HK Express"
     },
     {
       "region": "JP",
@@ -515,7 +521,7 @@
       "region": "KR",
       "cityZh": "首爾仁川",
       "cityEn": "Seoul–Incheon",
-      "airlinesRaw": "Air Busan（季節性）、Air Premia、Asiana Airlines、Cathay Pacific、Eastar Jet、HK Express、Hong Kong Airlines、Jeju Air、Korean Air、Trinity Airways"
+      "airlinesRaw": "Air Busan（季節性）、Air Premia、Cathay Pacific、Eastar Jet、HK Express、Hong Kong Airlines、Jeju Air、Korean Air、Trinity Airways"
     },
     {
       "region": "ME",
@@ -533,7 +539,7 @@
       "region": "ME",
       "cityZh": "杜拜",
       "cityEn": "Dubai–International",
-      "airlinesRaw": "Cathay Pacific（暫停，2027-01-31 復航）、Emirates"
+      "airlinesRaw": "Cathay Pacific（暫停，2027-03-28 復航）、Emirates"
     },
     {
       "region": "ME",
@@ -545,7 +551,7 @@
       "region": "ME",
       "cityZh": "利雅得",
       "cityEn": "Riyadh",
-      "airlinesRaw": "Cathay Pacific（暫停，2027-01-31 復航）"
+      "airlinesRaw": "Cathay Pacific（暫停，2027-03-29 復航）"
     },
     {
       "region": "NA",
@@ -641,7 +647,7 @@
       "region": "OC",
       "cityZh": "帛琉科羅爾",
       "cityEn": "Koror",
-      "airlinesRaw": "Greater Bay Airlines（季節性）、Hong Kong Airlines（季節性）"
+      "airlinesRaw": "Greater Bay Airlines（包機）、Hong Kong Airlines（包機）"
     },
     {
       "region": "OC",
@@ -731,7 +737,7 @@
       "region": "SA",
       "cityZh": "孟買",
       "cityEn": "Mumbai–Shivaji",
-      "airlinesRaw": "Cathay Pacific"
+      "airlinesRaw": "Air India（2027-04-10 開航）、Cathay Pacific"
     },
     {
       "region": "SEA",
@@ -887,7 +893,7 @@
       "region": "SEA",
       "cityZh": "斗湖",
       "cityEn": "Tawau",
-      "airlinesRaw": "Greater Bay Airlines（季節性）"
+      "airlinesRaw": "Greater Bay Airlines（包機）"
     },
     {
       "region": "SEA",
